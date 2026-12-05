@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A simple AI photo review for public-building access.">
+<title>AccessIQ · Photo check</title><link rel="stylesheet" href="style.css"><script defer src="app.js"></script>
+</head>
+<body>
+<main class="page">
+<header><a class="wordmark" href="#"><span class="brandmark">↳</span> AccessIQ</a><span class="badge">Photo check</span></header>
+<section class="intro"><p class="eyebrow">A SIMPLE ACCESSIBILITY CHECK</p><h1>Upload a photo.<br>Get one clear next step.</h1><p>Choose a photo of an entrance or route. AccessIQ describes what it can see and suggests one thing to check in person.</p></section>
+<section class="workspace">
+<label class="dropzone" id="dropzone" for="photo">
+<span class="upload-icon" aria-hidden="true">↑</span><strong id="upload-title">Choose a photo</strong><span>Door, ramp or pathway · JPG, PNG or WebP</span>
+<input id="photo" type="file" accept="image/*">
+</label>
+<div class="preview" id="preview" hidden><img id="preview-image" alt="Selected building photo"><button id="change-photo" class="text-button">Choose a different photo</button></div>
+<button id="analyze" class="primary" disabled>Check this photo</button>
+<div class="report" id="report" aria-live="polite"><span class="spark">✳</span><div><h2 id="report-title">Your result will appear here</h2><p id="report-body">Add a photo and select “Check this photo.”</p></div></div>
+<p class="privacy">The photo is sent to Google Gemini for review. Free-tier photos may be used to improve Google products. Avoid identifiable people or private details.</p>
+</section>
+<section class="note"><strong>Use this as a first look.</strong><span>A photo cannot confirm exact measurements or compliance. An auditor must check the building in person.</span></section>
+<footer>AccessIQ · Team 19, Applications of AI</footer>
+</main>
+</body></html>
