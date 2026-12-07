@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" role="img" aria-label="Illustration of a ramp and pathway to a campus building">
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#dcece8"/><stop offset="1" stop-color="#eef1dc"/></linearGradient><linearGradient id="ramp" x2=".2" y2="1"><stop stop-color="#e9e5d1"/><stop offset="1" stop-color="#b2b7a3"/></linearGradient></defs>
+<rect width="900" height="540" fill="url(#sky)"/><circle cx="738" cy="93" r="43" fill="#f4d78b" opacity=".82"/>
+<path d="M0 322 342 210h558v330H0z" fill="#d9ded0"/><path d="M0 398 404 264h496v276H0z" fill="#b8c7b3"/>
+<path d="M0 430 424 287l476 32v221H0z" fill="#e5e3d1"/><path d="M0 488 451 335l449 31v174H0z" fill="#d3d5c2"/>
+<path d="M117 215h455v129H117z" fill="#f2efdf"/><path d="M96 215h498v16H96z" fill="#588372"/><path d="M118 177h451l25 38H92z" fill="#d6ded1"/>
+<path d="M164 248h105v96H164z" fill="#86b5a7"/><path d="M177 260h79v84h-79z" fill="#b7d4c8"/><path d="M310 249h109v95H310z" fill="#75998b"/><path d="M428 249h109v95H428z" fill="#86b5a7"/>
+<path d="M0 442 416 302h113L98 478z" fill="url(#ramp)" stroke="#9aa995" stroke-width="5"/><path d="M0 402 410 269" fill="none" stroke="#638778" stroke-width="12"/><path d="M0 378 408 245" fill="none" stroke="#8ca696" stroke-width="9"/>
+<path d="M49 385 49 464m110-116v79m110-117v79m110-116v78" stroke="#547b6e" stroke-width="7"/><path d="M44 464 421 344" fill="none" stroke="#547b6e" stroke-width="8"/>
+<path d="M565 432q60-28 120 0v108H565z" fill="#d9bd91"/><path d="M544 426q83-42 162 0" fill="none" stroke="#778e7b" stroke-width="7"/><path d="M710 316c-4-36 13-64 36-63 28 5 34 37 18 67" fill="#69917b"/><path d="M724 323h29v87h-29z" fill="#927b5c"/>
+<path d="M95 505h640" stroke="#f3f0df" stroke-width="8" opacity=".7"/><path d="m667 468 49-17m-32 37 45-16m-29 36 47-17" stroke="#98b394" stroke-width="5"/>
+</svg>

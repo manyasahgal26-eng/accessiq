@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" role="img" aria-label="Illustration of a washroom entrance with accessibility sign">
+<defs><linearGradient id="tile" x2="0" y2="1"><stop stop-color="#e4efeb"/><stop offset="1" stop-color="#c7d8d0"/></linearGradient><linearGradient id="door" x2="1" y2="1"><stop stop-color="#47766b"/><stop offset="1" stop-color="#28554c"/></linearGradient></defs>
+<rect width="900" height="540" fill="#e7efeb"/><path d="M0 0h900v420H0z" fill="url(#tile)"/><path d="M0 420h900v120H0z" fill="#d4cdbb"/>
+<path d="M85 0v420m148-420v420m148-420v420m148-420v420m148-420v420m148-420v420M0 105h900M0 210h900M0 315h900" fill="none" stroke="#d3e1db" stroke-width="3"/>
+<path d="M367 62h332v367H367z" fill="#f7f3e8"/><path d="M389 84h287v345H389z" fill="url(#door)"/><path d="M414 107h170v287H414z" fill="#b5d3c7"/><path d="M431 125h136v247H431z" fill="#dcebe1"/><path d="M600 111v292" stroke="#d0c7b0" stroke-width="6"/><circle cx="616" cy="258" r="7" fill="#e9dca9"/>
+<rect x="123" y="146" width="175" height="180" rx="9" fill="#fffdf4" stroke="#d4e2d9" stroke-width="4"/><rect x="143" y="166" width="135" height="140" rx="6" fill="#e7f0e8"/>
+<circle cx="209" cy="211" r="18" fill="none" stroke="#287461" stroke-width="8"/><path d="M208 233v44m0-22-22 22m22-22 24 0m-24 22-17 24" fill="none" stroke="#287461" stroke-width="8" stroke-linecap="round"/><path d="M177 291h68" stroke="#287461" stroke-width="8" stroke-linecap="round"/>
+<path d="M83 426h744" stroke="#b6b6a2" stroke-width="5"/><path d="M331 430h405v18H331z" fill="#b9c8ba"/><path d="M371 448h334v16H371z" fill="#c7c6ad"/>
+<path d="M707 188c-13-33 3-69 28-71 25 4 34 33 19 64" fill="#76977b"/><path d="M720 192h25v77h-25z" fill="#947d5f"/><ellipse cx="732" cy="197" rx="43" ry="15" fill="#d9bd91"/>
+<path d="M0 493h900" stroke="#e8e4d2" stroke-width="11"/><path d="M68 390c0-18 15-32 33-32h25v58H68z" fill="#82a28b"/>
+</svg>

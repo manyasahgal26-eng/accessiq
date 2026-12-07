@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" role="img" aria-label="Illustration of a campus service counter with lower access section">
+<defs><linearGradient id="room" x2="0" y2="1"><stop stop-color="#e4efeb"/><stop offset="1" stop-color="#f5f0df"/></linearGradient><linearGradient id="wood" x2="0" y2="1"><stop stop-color="#c79665"/><stop offset="1" stop-color="#9f6e4c"/></linearGradient></defs>
+<rect width="900" height="540" fill="url(#room)"/><path d="M0 0h900v350H0z" fill="#e8f0e9"/><path d="M0 350h900v190H0z" fill="#d8d2c0"/>
+<path d="M76 52h740v26H76z" fill="#547e70"/><path d="M104 92h250v154H104z" fill="#f8f5e8"/><path d="M120 108h218v124H120z" fill="#d4e5da"/><path d="M385 96h355v18H385z" fill="#e0dfcf"/>
+<rect x="426" y="131" width="298" height="175" rx="10" fill="#f8f7ed"/><circle cx="497" cy="211" r="37" fill="#dff1a0"/><path d="m482 211 12 13 23-29" fill="none" stroke="#31725a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="M552 183h130m-130 22h105m-105 22h122" stroke="#afc5b5" stroke-width="9" stroke-linecap="round"/>
+<path d="M107 313h686v54H107z" fill="url(#wood)"/><path d="M107 367h686v124H107z" fill="#e9e4d3"/><path d="M107 367h346v21H107z" fill="#a9704d"/><path d="M453 367h340v20H453z" fill="#d49d68"/>
+<path d="M107 491h353v12H107z" fill="#9c7052"/><path d="M453 387h340v104H453z" fill="#f6f2e6"/><path d="M493 414h257v60H493z" fill="#d5e3d8" opacity=".72"/><path d="M512 446h218" stroke="#eff5eb" stroke-width="5"/>
+<path d="M0 495h900v45H0z" fill="#c6c6af"/><path d="M70 507h772" stroke="#e8e3d1" stroke-width="7"/>
+<path d="M47 262h39v94H47z" fill="#9eb6a4"/><path d="M34 258h65v12H34z" fill="#628873"/><path d="M64 224c-13 14-14 24 0 35 15-12 15-23 0-35" fill="#68a27e"/>
+<path d="M785 163h53v178h-53z" fill="#d1e0d4"/><path d="M801 178h21v151h-21z" fill="#a9c5b5"/>
+</svg>
