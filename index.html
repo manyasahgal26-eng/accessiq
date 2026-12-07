@@ -49,6 +49,45 @@
       </div>
     </section>
 
+    <section class="review-section" aria-labelledby="review-heading">
+      <div class="section-heading"><div><p class="eyebrow">YOUR WALKTHROUGH</p><h2 id="review-heading">Review a photo</h2></div><span class="section-hint">Sample examples work without AI</span></div>
+      <div class="review-grid">
+        <section class="photo-panel" aria-label="Selected photo">
+          <div class="panel-top"><div><span class="small-label">PHOTO</span><h3 id="photo-heading">Choose an example above</h3></div><span id="photo-state" class="state-pill">Waiting</span></div>
+          <div id="photo-stage" class="photo-stage">
+            <div id="empty-photo" class="empty-photo"><span class="empty-icon">▧</span><strong>Your example will appear here</strong><span>Or add your own campus photo below</span></div>
+            <img id="selected-photo" alt="Selected campus access example" hidden>
+          </div>
+          <div class="photo-caption"><span id="photo-caption">Choose an area above to preview its sample scene.</span><button id="clear-selection" class="quiet-button" type="button" hidden>Clear</button></div>
+          <div class="upload-box">
+            <div class="upload-copy"><span class="upload-symbol">＋</span><div><strong>Use your own photo</strong><span>JPG, PNG or WebP · up to 15 MB</span></div></div>
+            <input id="photo" type="file" accept="image/jpeg,image/png,image/webp" hidden>
+            <button id="choose-photo" class="secondary-button" type="button">Choose photo</button>
+          </div>
+          <label class="domain-label" for="domain">What are you looking at?</label>
+          <select id="domain" class="domain-select">
+            <option value="entrance">Entrance &amp; doors</option>
+            <option value="route">Ramps &amp; pathways</option>
+            <option value="washroom">Washrooms</option>
+            <option value="counter">Service counters</option>
+          </select>
+          <button id="analyze" class="primary-button" type="button" disabled>Review my photo <span aria-hidden="true">→</span></button>
+          <p class="privacy-note">Only your uploaded photo is sent to the prototype's AI review service when you choose Review. Sample scenes use built-in example notes. Avoid identifiable people or private details.</p>
+        </section>
+
+        <section class="result-panel" aria-labelledby="result-heading" aria-live="polite">
+          <div class="panel-top result-head"><div><span class="small-label">ACCESSIQ REVIEW</span><h3 id="result-heading">Your review will appear here</h3></div><span id="result-badge" class="result-badge">Not reviewed</span></div>
+          <div id="result-empty" class="result-empty"><span class="result-symbol">✳</span><p>Select a sample area to see an example, or upload your own photo.</p></div>
+          <div id="result-content" hidden>
+            <article class="finding-card"><span class="finding-label"><span class="finding-mark">1</span> WHAT'S VISIBLE</span><p id="observation"></p></article>
+            <article class="action-card"><span class="finding-label"><span class="finding-mark">2</span> WHAT TO CHECK NEXT</span><p id="next-step"></p></article>
+            <div class="human-check"><span class="check-icon">✓</span><div><strong>Verify it on site</strong><p>Measure the feature and check the full route with an accessibility auditor and users.</p></div></div>
+          </div>
+          <div class="result-footer"><span class="footer-dot"></span><span id="result-footnote">This is guidance for a human review, not an access score.</span></div>
+        </section>
+      </div>
+    </section>
+
     <section class="promise-section" aria-label="AccessIQ modules">
       <div class="section-heading"><div><p class="eyebrow">THE ACCESSIQ PLAN</p><h2>Four simple steps from photo to plan</h2></div><span class="section-hint">Tap a step to explore the demo</span></div>
       <div class="module-grid">
@@ -107,45 +146,6 @@
     <section class="future-section">
       <div class="section-heading"><div><p class="eyebrow">PROPOSED NEXT STEPS · NOT BUILT IN THIS DEMO</p><h2>What a future version could add</h2></div></div>
       <div class="future-grid"><article><b>Sensory access profile</b><p>Include needs such as quieter routes or clearer visual cues.</p></article><article><b>Multilingual field prompts</b><p>Offer short evidence requests in more campus languages.</p></article><article><b>Offline photo capture</b><p>Save a field note when connectivity is weak, then sync later.</p></article><article><b>Audited pilot</b><p>Compare system suggestions with independent accessibility audits and user feedback before relying on them.</p></article></div>
-    </section>
-
-    <section class="review-section" aria-labelledby="review-heading">
-      <div class="section-heading"><div><p class="eyebrow">YOUR WALKTHROUGH</p><h2 id="review-heading">Review a photo</h2></div><span class="section-hint">Sample examples work without AI</span></div>
-      <div class="review-grid">
-        <section class="photo-panel" aria-label="Selected photo">
-          <div class="panel-top"><div><span class="small-label">PHOTO</span><h3 id="photo-heading">Choose an example above</h3></div><span id="photo-state" class="state-pill">Waiting</span></div>
-          <div id="photo-stage" class="photo-stage">
-            <div id="empty-photo" class="empty-photo"><span class="empty-icon">▧</span><strong>Your example will appear here</strong><span>Or add your own campus photo below</span></div>
-            <img id="selected-photo" alt="Selected campus access example" hidden>
-          </div>
-          <div class="photo-caption"><span id="photo-caption">Choose an area above to preview its sample scene.</span><button id="clear-selection" class="quiet-button" type="button" hidden>Clear</button></div>
-          <div class="upload-box">
-            <div class="upload-copy"><span class="upload-symbol">＋</span><div><strong>Use your own photo</strong><span>JPG, PNG or WebP · up to 15 MB</span></div></div>
-            <input id="photo" type="file" accept="image/jpeg,image/png,image/webp" hidden>
-            <button id="choose-photo" class="secondary-button" type="button">Choose photo</button>
-          </div>
-          <label class="domain-label" for="domain">What are you looking at?</label>
-          <select id="domain" class="domain-select">
-            <option value="entrance">Entrance &amp; doors</option>
-            <option value="route">Ramps &amp; pathways</option>
-            <option value="washroom">Washrooms</option>
-            <option value="counter">Service counters</option>
-          </select>
-          <button id="analyze" class="primary-button" type="button" disabled>Review my photo <span aria-hidden="true">→</span></button>
-          <p class="privacy-note">Only your uploaded photo is sent to the prototype's AI review service when you choose Review. Sample scenes use built-in example notes. Avoid identifiable people or private details.</p>
-        </section>
-
-        <section class="result-panel" aria-labelledby="result-heading" aria-live="polite">
-          <div class="panel-top result-head"><div><span class="small-label">ACCESSIQ REVIEW</span><h3 id="result-heading">Your review will appear here</h3></div><span id="result-badge" class="result-badge">Not reviewed</span></div>
-          <div id="result-empty" class="result-empty"><span class="result-symbol">✳</span><p>Select a sample area to see an example, or upload your own photo.</p></div>
-          <div id="result-content" hidden>
-            <article class="finding-card"><span class="finding-label"><span class="finding-mark">1</span> WHAT'S VISIBLE</span><p id="observation"></p></article>
-            <article class="action-card"><span class="finding-label"><span class="finding-mark">2</span> WHAT TO CHECK NEXT</span><p id="next-step"></p></article>
-            <div class="human-check"><span class="check-icon">✓</span><div><strong>Verify it on site</strong><p>Measure the feature and check the full route with an accessibility auditor and users.</p></div></div>
-          </div>
-          <div class="result-footer"><span class="footer-dot"></span><span id="result-footnote">This is guidance for a human review, not an access score.</span></div>
-        </section>
-      </div>
     </section>
 
     <section class="how-it-works" aria-label="How AccessIQ helps">
