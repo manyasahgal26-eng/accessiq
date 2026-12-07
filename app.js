@@ -21,33 +21,33 @@ const examples = {
   entrance: {
     title: 'Entrance & doors',
     photoTitle: 'Campus entrance',
-    image: 'assets/sample-entrance.svg',
-    caption: 'Illustration · an entrance with a visible threshold',
-    observation: 'The example scene shows a raised threshold at the doorway. The image does not show whether another step-free entrance is available.',
-    nextStep: 'Measure the threshold and clear doorway width. Follow the route from the public path to the entrance and note any alternative step-free entry.',
+    image: 'assets/photos/accessible-entrance.jpg',
+    caption: 'Real public example photo · accessible entrance in Delhi · not our campus',
+    observation: 'The public example photo shows a step-free entrance approach. A photo alone does not confirm doorway width, threshold height, door force, or a continuous route.',
+    nextStep: 'Measure the clear doorway and threshold, then follow the route from the public path through the door. Confirm the door can be operated by users.',
   },
   route: {
     title: 'Ramps & pathways',
     photoTitle: 'Ramp & pathway',
-    image: 'assets/sample-route.svg',
-    caption: 'Illustration · a sloped path leading to a campus building',
-    observation: 'The example scene shows a sloped path and handrails. A picture cannot establish the slope, surface condition, or whether the landing is large enough.',
+    image: 'assets/photos/ramp-handrails.jpg',
+    caption: 'Real public example photo · ramp in Lublin, Poland · not our campus',
+    observation: 'The public example photo shows a ramp with handrails. It cannot establish the slope, surface condition, handrail details, or whether the landing is large enough.',
     nextStep: 'Measure the slope and landing, then check for a continuous, firm route with enough clear width.',
   },
   washroom: {
     title: 'Washrooms',
     photoTitle: 'Campus washroom',
-    image: 'assets/sample-washroom.svg',
-    caption: 'Illustration · a washroom entry and access sign',
-    observation: 'The example scene shows an access sign beside a washroom entrance. A sign alone does not confirm that the room can be entered or used.',
+    image: 'assets/photos/accessible-toilet.jpg',
+    caption: 'Real public example photo · accessible toilet in Swansea · not our campus',
+    observation: 'The public example photo shows accessible toilet facilities. It cannot confirm the approach route, turning space, reach ranges, or whether every feature is usable.',
     nextStep: 'Check clear door width, turning space, grab rails, and whether fixtures can be reached from a seated position.',
   },
   counter: {
     title: 'Service counters',
     photoTitle: 'Service counter',
-    image: 'assets/sample-counter.svg',
-    caption: 'Illustration · a campus help desk with a lower counter section',
-    observation: 'The example scene shows a lower counter section and an open approach. The image does not confirm knee clearance or whether the route to the desk is clear.',
+    image: 'assets/photos/reception-counter.jpg',
+    caption: 'Real public example photo · reception counter in Brisbane · not our campus',
+    observation: 'The public example photo shows a reception counter. The image does not confirm counter height, knee clearance, or whether the route to the desk is clear.',
     nextStep: 'Measure the lower counter and knee space, then check that someone using a mobility device can approach and turn.',
   },
 };
@@ -84,19 +84,19 @@ function selectExample(key) {
   sampleCards.forEach((card) => card.setAttribute('aria-pressed', String(card.dataset.sample === key)));
   domain.value = key;
   previewImage.src = example.image;
-  previewImage.alt = example.photoTitle + ' sample illustration';
+  previewImage.alt = example.photoTitle + ' real-world public example photo';
   previewImage.hidden = false;
   emptyPhoto.hidden = true;
   photoHeading.textContent = example.photoTitle;
-  photoState.textContent = 'Example';
+  photoState.textContent = 'Photo example';
   photoState.className = 'state-pill example-state';
   photoCaption.textContent = example.caption;
   clearSelection.hidden = false;
   analyze.disabled = true;
   analyze.textContent = 'Choose your own photo to use AI';
   resultHeading.textContent = 'Example review';
-  resultBadge.textContent = 'Illustrative only';
-  resultFootnote.textContent = 'Built-in example notes · no image analysis was run.';
+  resultBadge.textContent = 'Demo notes';
+  resultFootnote.textContent = 'Real photo from a public example location · prepared demo notes, no AI analysis run.';
   setReview(example.observation, example.nextStep);
   document.querySelector('#review-heading').scrollIntoView({ behavior: 'smooth', block: 'start' });
 }
@@ -211,3 +211,61 @@ analyze.addEventListener('click', async () => {
 });
 
 window.addEventListener('beforeunload', releaseUploadedPhoto);
+
+// The following interactions demonstrate the proposed modules with fictional sample data.
+document.querySelectorAll('[data-jump]').forEach((button) => button.addEventListener('click', () => {
+  document.getElementById(button.dataset.jump)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+}));
+
+document.querySelectorAll('.request-evidence').forEach((button) => button.addEventListener('click', () => {
+  const row = button.closest('.evidence-row');
+  row.dataset.status = 'requested';
+  row.querySelector('.status-icon').textContent = '↗';
+  row.querySelector('.status-icon').className = 'status-icon requested';
+  row.querySelector('.status-text')?.remove();
+  button.textContent = 'Request sent';
+  button.disabled = true;
+}));
+
+document.querySelectorAll('.route-node.place').forEach((node) => node.addEventListener('click', () => {
+  const place = node.querySelector('small').textContent;
+  document.querySelectorAll('.route-node.place').forEach((item) => item.classList.toggle('selected', item === node));
+  document.querySelector('#route-title').textContent = `${place} is beyond the lobby door`;
+  document.querySelector('#route-description').textContent = `In this fictional map, this destination depends on the lobby route. Confirm the door, alternate entrances, and the complete path on site before deciding if access is blocked.`;
+}));
+
+document.querySelector('#profile').addEventListener('change', (event) => {
+  const profile = event.target.value;
+  document.querySelector('#route-description').textContent = profile === 'Wheelchair user'
+    ? 'In this fictional map, the door is marked as a possible bottleneck. We have not measured it, so the affected paths remain unconfirmed.'
+    : 'In this fictional map, check whether the route is step-free from the path to each destination. Ramps, lifts, thresholds, and outages all need an on-site check.';
+});
+
+const budgetSlider = document.querySelector('#budget-slider');
+const budgetChecks = [...document.querySelectorAll('.repair-check')];
+const rupees = (number) => `₹${Number(number).toLocaleString('en-IN')}`;
+function updateBudget() {
+  const cap = Number(budgetSlider.value);
+  const selected = budgetChecks.filter((check) => check.checked);
+  const total = selected.reduce((sum, check) => sum + Number(check.dataset.cost), 0);
+  const gain = selected.reduce((sum, check) => sum + Number(check.dataset.gain), 0);
+  document.querySelector('#budget-value').textContent = rupees(cap);
+  document.querySelector('#budget-total').textContent = rupees(total);
+  document.querySelector('#budget-gain').textContent = `${gain} more`;
+  const reachable = Math.min(3, 1 + gain);
+  document.querySelector('#reach-count').textContent = `${reachable} of 3`;
+  document.querySelector('#reach-meter-fill').style.width = `${Math.round(reachable / 3 * 100)}%`;
+  document.querySelectorAll('.destination-list li[data-destination]').forEach((item, index) => {
+    const restored = index < Math.max(0, reachable - 1);
+    item.classList.toggle('reachable', restored);
+    item.classList.toggle('unreachable', !restored);
+    item.querySelector('span').textContent = restored ? 'Projected*' : 'Needs review';
+  });
+  const status = document.querySelector('#budget-status');
+  status.textContent = total <= cap ? 'Within example budget' : 'Over example budget';
+  status.className = `budget-status ${total <= cap ? 'good' : 'over'}`;
+  document.querySelector('#budget-note').textContent = selected.length ? 'Confirm measurements first' : 'Select an example repair';
+}
+budgetSlider.addEventListener('input', updateBudget);
+budgetChecks.forEach((check) => check.addEventListener('change', updateBudget));
+document.querySelector('#print-report').addEventListener('click', () => window.print());

@@ -31,22 +31,82 @@
       <div class="section-heading"><div><p class="eyebrow">START WITH AN EXAMPLE</p><h2 id="areas-heading">Choose a campus area</h2></div><span class="section-hint">Tap a card to see a sample review</span></div>
       <div class="area-grid">
         <button class="area-card" type="button" data-sample="entrance" aria-pressed="false">
-          <span class="area-image"><img src="assets/sample-entrance.svg" alt=""><span class="illustration-tag">SAMPLE SCENE</span></span>
+          <span class="area-image"><img src="assets/photos/accessible-entrance.jpg" alt="Accessible building entrance with a ramp"><span class="illustration-tag">REAL PHOTO · PUBLIC EXAMPLE</span></span>
           <span class="area-copy"><span class="area-title">Entrance &amp; doors</span><span class="area-subtitle">Thresholds, doorways, entry paths</span><span class="area-action">Explore example <span aria-hidden="true">→</span></span></span>
         </button>
         <button class="area-card" type="button" data-sample="route" aria-pressed="false">
-          <span class="area-image"><img src="assets/sample-route.svg" alt=""><span class="illustration-tag">SAMPLE SCENE</span></span>
+          <span class="area-image"><img src="assets/photos/ramp-handrails.jpg" alt="Ramp with handrails"><span class="illustration-tag">REAL PHOTO · PUBLIC EXAMPLE</span></span>
           <span class="area-copy"><span class="area-title">Ramps &amp; pathways</span><span class="area-subtitle">Slopes, handrails, clear routes</span><span class="area-action">Explore example <span aria-hidden="true">→</span></span></span>
         </button>
         <button class="area-card" type="button" data-sample="washroom" aria-pressed="false">
-          <span class="area-image"><img src="assets/sample-washroom.svg" alt=""><span class="illustration-tag">SAMPLE SCENE</span></span>
+          <span class="area-image"><img src="assets/photos/accessible-toilet.jpg" alt="Accessible toilet facilities"><span class="illustration-tag">REAL PHOTO · PUBLIC EXAMPLE</span></span>
           <span class="area-copy"><span class="area-title">Washrooms</span><span class="area-subtitle">Access, turning space, signage</span><span class="area-action">Explore example <span aria-hidden="true">→</span></span></span>
         </button>
         <button class="area-card" type="button" data-sample="counter" aria-pressed="false">
-          <span class="area-image"><img src="assets/sample-counter.svg" alt=""><span class="illustration-tag">SAMPLE SCENE</span></span>
+          <span class="area-image"><img src="assets/photos/reception-counter.jpg" alt="Wheelchair accessible reception counter"><span class="illustration-tag">REAL PHOTO · PUBLIC EXAMPLE</span></span>
           <span class="area-copy"><span class="area-title">Service counters</span><span class="area-subtitle">Approach space, counter access</span><span class="area-action">Explore example <span aria-hidden="true">→</span></span></span>
         </button>
       </div>
+    </section>
+
+    <section class="promise-section" aria-label="AccessIQ modules">
+      <div class="section-heading"><div><p class="eyebrow">THE ACCESSIQ PLAN</p><h2>Four simple steps from photo to plan</h2></div><span class="section-hint">Tap a step to explore the demo</span></div>
+      <div class="module-grid">
+        <button class="module-card" data-jump="verify" type="button"><span class="module-num">01</span><span class="module-icon">✓</span><strong>AccessVerify</strong><span>Track what is known and ask for missing evidence.</span><i>Open evidence queue →</i></button>
+        <button class="module-card" data-jump="chain" type="button"><span class="module-num">02</span><span class="module-icon">⌁</span><strong>AccessChain</strong><span>See which places a barrier could affect.</span><i>Explore the route →</i></button>
+        <button class="module-card" data-jump="budget" type="button"><span class="module-num">03</span><span class="module-icon">₹</span><strong>AccessBudget</strong><span>Compare example repairs against a budget.</span><i>Compare repairs →</i></button>
+        <button class="module-card" data-jump="report" type="button"><span class="module-num">04</span><span class="module-icon">▤</span><strong>Audit summary</strong><span>Review decisions, gaps, and next actions.</span><i>View summary →</i></button>
+      </div>
+      <p class="demo-banner"><b>Demo data:</b> These example photos are from public locations, not our campus. The locations, evidence statuses, prices, and route gains below are fictional planning examples—not a real audit or verified measurements.</p>
+    </section>
+
+    <section id="verify" class="feature-section">
+      <div class="feature-heading"><div><p class="eyebrow">01 · ACCESSVERIFY</p><h2>What do we know, and what is still missing?</h2><p>Each item has a clear status and a next step. “Unknown” means we need a person to check it.</p></div><span class="demo-chip">Illustrative campus example</span></div>
+      <div class="verify-layout">
+        <div class="evidence-list" id="evidence-list">
+          <article class="evidence-row" data-status="confirmed"><span class="status-icon confirmed">✓</span><div><strong>Lobby entrance threshold</strong><small>Evidence E-01 · main entrance · Demo rule set v1</small></div><span class="status-text">Check recorded</span></article>
+          <article class="evidence-row" data-status="barrier"><span class="status-icon barrier">!</span><div><strong>Lobby door clear width</strong><small>Evidence E-04 · example barrier · needs field measurement</small></div><span class="status-text barrier-text">Barrier to verify</span></article>
+          <article class="evidence-row" data-status="missing"><span class="status-icon missing">?</span><div><strong>Ramp landing depth</strong><small>Evidence E-02 · measurement needed · High route impact</small></div><button class="tiny-button request-evidence" type="button">Request check</button></article>
+          <article class="evidence-row" data-status="unknown"><span class="status-icon unknown">…</span><div><strong>Washroom route width</strong><small>Evidence E-03 · no clear photo or measurement · Quick check</small></div><button class="tiny-button request-evidence" type="button">Request check</button></article>
+        </div>
+        <aside class="plain-card"><span class="card-kicker">WHY THIS HELPS</span><h3>No guessing when evidence is missing</h3><p>AccessVerify asks for the next useful photo or measurement. Until then, the check stays <b>Unknown</b> and affected routes are flagged for review.</p><div class="mini-flow"><span>Photo or measure</span><b>→</b><span>Record status</span><b>→</b><span>Ask next check</span></div></aside>
+      </div>
+    </section>
+
+    <section id="chain" class="feature-section tinted">
+      <div class="feature-heading"><div><p class="eyebrow">02 · ACCESSCHAIN</p><h2>Follow the route, not just the obstacle</h2><p>A barrier matters because of the places someone may not be able to reach.</p></div><label class="profile-select">View for <select id="profile"><option>Wheelchair user</option><option>Step-free route user</option></select></label></div>
+      <div class="chain-layout">
+        <div class="route-map" aria-label="Illustrative route map"><div class="route-line"></div><div class="route-node start"><span>●</span><small>Path</small></div><div class="route-node door barrier-node" id="barrier-node"><span>!</span><small>Lobby door</small></div><div class="route-node place reception"><span>⌂</span><small>Reception</small></div><div class="route-node place library"><span>▤</span><small>Library</small></div><div class="route-node place washroom-node"><span>♿</span><small>Washroom</small></div><div class="route-note">Select a location to see why the barrier matters</div></div>
+        <div class="route-detail"><span class="card-kicker">EXAMPLE ROUTE IMPACT</span><h3 id="route-title">Lobby door needs a closer check</h3><p id="route-description">In this fictional map, the door is marked as a possible bottleneck. We have not measured it, so the affected paths remain unconfirmed.</p><div class="reach-meter"><div><span>Destinations reachable (illustrative)</span><strong id="reach-count">1 of 3</strong></div><div class="meter-track"><span id="reach-meter-fill"></span></div></div><ul class="destination-list"><li class="reachable">Campus path <span>Reachable</span></li><li class="unreachable" data-destination="Reception">Reception <span>Needs review</span></li><li class="unreachable" data-destination="Library">Library <span>Needs review</span></li><li class="unreachable" data-destination="Washroom">Washroom <span>Needs review</span></li></ul><button class="tiny-button" data-jump="budget" type="button">See example repair plan →</button></div>
+      </div>
+    </section>
+
+    <section id="budget" class="feature-section">
+      <div class="feature-heading"><div><p class="eyebrow">03 · ACCESSBUDGET</p><h2>Compare example repair choices</h2><p>Adjust the spending cap and select ideas to see a simple illustrative comparison.</p></div><span class="demo-chip">Example estimates only</span></div>
+      <div class="budget-layout">
+        <div class="budget-controls"><label for="budget-slider">Example budget <strong id="budget-value">₹40,000</strong></label><input id="budget-slider" type="range" min="5000" max="60000" step="5000" value="40000"><div class="range-ends"><span>₹5k</span><span>₹60k</span></div>
+          <label class="repair-option"><input type="checkbox" class="repair-check" data-cost="35000" data-gain="2" checked><span><b>Adjust lobby entrance</b><small>Illustrative cost ₹35,000 · may reconnect key destinations</small></span><strong>₹35k</strong></label>
+          <label class="repair-option"><input type="checkbox" class="repair-check" data-cost="8000" data-gain="0"><span><b>Add directional signs</b><small>Illustrative cost ₹8,000 · improves wayfinding</small></span><strong>₹8k</strong></label>
+          <label class="repair-option"><input type="checkbox" class="repair-check" data-cost="12000" data-gain="1"><span><b>Improve ramp landing</b><small>Illustrative cost ₹12,000 · depends on field measurement</small></span><strong>₹12k</strong></label>
+        </div>
+        <aside class="budget-result"><span class="card-kicker">YOUR EXAMPLE PLAN</span><div class="budget-total"><span>Estimated total</span><strong id="budget-total">₹35,000</strong></div><div id="budget-status" class="budget-status good">Within example budget</div><div class="budget-summary"><div><span>Destinations possibly restored</span><b id="budget-gain">2 more</b></div><div><span>Planning note</span><b id="budget-note">Confirm measurements first</b></div></div><p>Simple demo arithmetic only. The proposed project may later use an optimization solver; this prototype does not run one or validate construction costs.</p></aside>
+      </div>
+    </section>
+
+    <section id="report" class="feature-section report-section">
+      <div class="feature-heading"><div><p class="eyebrow">04 · AUDITOR SUMMARY</p><h2>A clear hand-off for the next site visit</h2><p>Evidence trail, open questions, route impact, and proposed next actions in one place.</p></div><button id="print-report" class="secondary-button" type="button">Print / save summary</button></div>
+      <div class="report-grid"><article><span class="report-num">01</span><b>Evidence to collect</b><p>Measure the lobby threshold and ramp landing; photograph the washroom route.</p></article><article><span class="report-num">02</span><b>Route to confirm</b><p>Walk from the public path to reception, library, and washroom with a user and auditor.</p></article><article><span class="report-num">03</span><b>Repair discussion</b><p>Compare options after measurements, site constraints, and local requirements are confirmed.</p></article></div>
+      <p class="report-caveat">Human review required. This prototype does not certify accessibility, apply a complete legal standard, or replace a qualified audit.</p>
+    </section>
+
+    <section class="use-cases">
+      <div><p class="eyebrow">WHERE THE IDEA COULD HELP</p><h2>Same steps, different public services</h2></div>
+      <div class="use-case-grid"><article><span>🏫</span><b>Campus services block</b><p>Check entry, reception, library, and washroom routes.</p></article><article><span>🏥</span><b>District hospital</b><p>Flag a lift outage and identify which clinics need an alternate route.</p></article><article><span>🏢</span><b>Municipal office</b><p>Review a service counter approach and queue access.</p></article></div>
+    </section>
+
+    <section class="future-section">
+      <div class="section-heading"><div><p class="eyebrow">PROPOSED NEXT STEPS · NOT BUILT IN THIS DEMO</p><h2>What a future version could add</h2></div></div>
+      <div class="future-grid"><article><b>Sensory access profile</b><p>Include needs such as quieter routes or clearer visual cues.</p></article><article><b>Multilingual field prompts</b><p>Offer short evidence requests in more campus languages.</p></article><article><b>Offline photo capture</b><p>Save a field note when connectivity is weak, then sync later.</p></article><article><b>Audited pilot</b><p>Compare system suggestions with independent accessibility audits and user feedback before relying on them.</p></article></div>
     </section>
 
     <section class="review-section" aria-labelledby="review-heading">
@@ -95,7 +155,7 @@
       <div class="how-step"><span>03</span><strong>Verify</strong><p>Have a person check the real route and dimensions.</p></div>
     </section>
   </main>
-  <footer><span>AccessIQ · Team 19 · Applications of AI</span><span>AI guidance supports review; it does not certify accessibility.</span></footer>
+  <footer><span>AccessIQ · Team 19 · Applications of AI · <a href="assets/photos/PHOTO_CREDITS.md">Photo credits</a></span><span>AI guidance supports review; it does not certify accessibility.</span></footer>
 </div>
 </body>
 </html>
